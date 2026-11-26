@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: doushi-zuojia
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /api/health
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: DATA_DIR
+        value: /var/data
+    # 免费计划不支持持久磁盘；升级到 starter 后取消注释即可持久化 data/db.json
+    # disk:
+    #   name: data
+    #   mountPath: /var/data
+    #   sizeGB: 1

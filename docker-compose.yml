@@ -1,0 +1,12 @@
+services:
+  april-writing:
+    build: .
+    ports:
+      - "4173:4173"
+    volumes:
+      - ./data:/data
+    environment:
+      - HOST=0.0.0.0
+      - PORT=4173
+      - DATA_DIR=/data
+    restart: unless-stopped

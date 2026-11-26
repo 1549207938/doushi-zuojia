@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f5f1e7" />
+    <title>都是作家 · 长篇小说续写工作台</title>
+    <meta
+      name="description"
+      content="先搭骨架，再填肉，最后统一修皮。按四阶段工作流，陪你把一部长篇小说写完。"
+    />
+    <link rel="stylesheet" href="./app.css" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script>
+      // 浏览器里没有 process.env，给 React 生产版一个最小 shim
+      window.process = { env: { NODE_ENV: 'production' } }
+    </script>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
